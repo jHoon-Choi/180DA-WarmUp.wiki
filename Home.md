@@ -12,4 +12,7 @@ To address these challenges, a novel, cost-effective smartphone-based mercury de
 
 This method detects mercury in water samples by utilizing gold nanoparticles (Au NPs) that change color in the presence of mercury (II) ions. The system's mobile application calculates and displays the mercury concentration based on the captured images, providing immediate results suitable for on-site detection.
 
+<img width="650" alt="Screenshot 2024-11-08 at 5 59 25 PM" src="https://github.com/user-attachments/assets/8e582961-83ab-47bb-a9a0-c023c06fc229">
+
+
 The design of the opto-mechanical attachment used with the smartphone, as shown in Figure 1, includes two LEDs (523 nm green and 625 nm red) powered by button cells, illuminating the sample and control solutions placed in cuvettes. The transmitted light through these cuvettes is captured by the smartphone camera through an external lens, which ensures uniform illumination and accurate imaging. This attachment is lightweight and integrates seamlessly with the smartphone, enabling portable and convenient mercury detection.
