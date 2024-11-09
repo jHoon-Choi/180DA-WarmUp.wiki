@@ -66,10 +66,10 @@ Results are displayed on the screen and stored with time stamps and GPS coordina
 
 ## Specificity Tests
 
-Specificity tests evaluated the system's ability to detect mercury (II) ions amidst other metal ions like Fe3+, Ca2+, Cu2+, and Pb2+. Results indicated that the assay predominantly responds to mercury (II) ions with minimal interference from other metals, demonstrating high specificity for mercury detection (Figure 5).
+Specificity tests evaluated the system's ability to detect mercury (II) ions amidst other metal ions like Fe3+, Ca2+, Cu2+, and Pb2+. Results indicated that the assay predominantly responds to mercury (II) ions with minimal interference from other metals, demonstrating high specificity for mercury detection in Figure 5.
 
 
-<img width="528" alt="Screenshot 2024-11-08 at 6 35 15 PM" src="https://github.com/user-attachments/assets/9715fbb8-e440-42e0-84f2-4d46d67b5dbf">
+<img width="360" alt="Screenshot 2024-11-08 at 6 35 15 PM" src="https://github.com/user-attachments/assets/9715fbb8-e440-42e0-84f2-4d46d67b5dbf">
 
 
 
