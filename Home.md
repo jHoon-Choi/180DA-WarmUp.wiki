@@ -6,6 +6,8 @@ Traditional detection methods, such as Atomic Absorption Spectroscopy (AAS), Ind
 
 Furthermore, mercury's impact on the environment is profound, affecting aquatic ecosystems globally. The contamination is especially problematic in regions with high industrial activity and artisanal small- scale gold mining, where mercury is often released into water bodies. Therefore, there is a critical need for a detection system that is both effective and accessible.
 
+
+
 # New Mercury Detection System
 
 To address these challenges, a novel, cost-effective smartphone-based mercury detection system utilizing a plasmonic colorimetric assay has been developed. 
@@ -26,8 +28,7 @@ This dual-light-source approach enhances the accuracy and sensitivity of the det
 
 
 
-## Mechanism of Mercury Detection
-
+# Mechanism of Mercury Detection
 
 The schematic, in Figure 2a, shows how mercury (II) ions (Hg2+) cause the aggregation of gold nanoparticles (Au NPs) in the presence of NaCl, leading to a color change used for detection. 
 
@@ -35,13 +36,14 @@ Initially, aptamers bind to mercury(II) ions (Hg²⁺) present in the water samp
 
 
 
-<img width="363" alt="Screenshot 2024-11-08 at 6 04 35 PM" src="https://github.com/user-attachments/assets/676b4b27-08a1-4145-ae82-e684fd289430">
+<img width="517" alt="Screenshot 2024-11-08 at 6 37 01 PM" src="https://github.com/user-attachments/assets/25b0b0c5-09b7-4654-9b4b-9d9a40d69926">
 
 
 
 The captured image on a smartphone under dual-wavelength illumination is shown in Figure 2b, where the control (Ctrl) and sample cuvettes are illuminated by red (625 nm) and green (523 nm) LEDs. The distance between the illumination spots ensures accurate measurement. 
 
 The image processing steps are detailed in Figure 2c, where the application separates the red and green channels to compute the green-to-red (G/R) ratio, normalizing the sample signal (G/R_S) against the control signal (G/R_C) to quantify mercury concentration. This dual-color approach enhances the accuracy and sensitivity of mercury detection.
+
 
 
 # Application Interface and Functionality
@@ -53,4 +55,31 @@ The application guides users through capturing a transmission image of the sampl
 Results are displayed on the screen and stored with time stamps and GPS coordinates for detailed tracking. Users can upload results to a secure server for spatiotemporal mapping, showing variations in mercury levels across different locations and times. The application's main menu, calibration, image processing, result display, and mapping features are illustrated in Figure 3.
 
 
-<img width="336" alt="Screenshot 2024-11-08 at 6 23 49 PM" src="https://github.com/user-attachments/assets/95bd35cb-2d75-40fd-bdb4-1fcfbf901121">
+
+<img width="507" alt="Screenshot 2024-11-08 at 6 36 26 PM" src="https://github.com/user-attachments/assets/0aa6cd85-a135-48f9-a3d2-abdab5ed0db6">
+
+
+
+## Specificity Tests
+
+Specificity tests evaluated the system's ability to detect mercury (II) ions amidst other metal ions like Fe3+, Ca2+, Cu2+, and Pb2+. Results indicated that the assay predominantly responds to mercury (II) ions with minimal interference from other metals, demonstrating high specificity for mercury detection (Figure 5).
+
+
+<img width="528" alt="Screenshot 2024-11-08 at 6 35 15 PM" src="https://github.com/user-attachments/assets/9715fbb8-e440-42e0-84f2-4d46d67b5dbf">
+
+
+
+# Mapping of Mercury Concentration in Water Samples in California
+
+To validate the effectiveness of our smartphone-based mercury detection system, they conducted field tests at over 50 different locations in California, including city tap water sources, rivers, lakes, and coastal areas. Water samples were collected in sterile containers and tested on-site using the system. The same protocol for sample preparation and detection, as detailed earlier, was followed to ensure consistency and accuracy across all tests.
+
+Data from each test, including the mercury concentration levels, GPS coordinates, and time stamps, were recorded using the smartphone application. The collected data was then uploaded to a secure server for spatiotemporal analysis. A total of 150 samples were tested, with mercury concentrations ranging from undetectable levels to above the WHO guideline value of 6 ppb.
+
+The results of the field testing are presented in Figure 6. The spatiotemporal map shows the distribution of mercury concentrations across different locations. Higher mercury levels were observed in coastal areas, particularly in the San Francisco Bay, likely due to industrial discharge and other anthropogenic activities. In contrast, city tap water samples generally showed undetectable levels of mercury, indicating effective municipal water treatment processes.
+
+
+<img width="523" alt="Screenshot 2024-11-08 at 6 35 58 PM" src="https://github.com/user-attachments/assets/52fe4fe3-14e6-4215-aaa5-6df29854b969">
+
+
+
+
