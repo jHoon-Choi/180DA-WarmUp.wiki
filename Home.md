@@ -1,6 +1,8 @@
 # Introduction
 
-<img width="294" alt="Screenshot 2024-11-08 at 6 39 59 PM" src="https://github.com/user-attachments/assets/6d209175-7251-442d-8828-d7ec93931aac">
+
+<img width="810" alt="Screenshot 2024-11-08 at 6 43 28 PM" src="https://github.com/user-attachments/assets/1b067fc1-bc19-4143-8a5e-29b426db1c58">
+
 
 Mercury contamination in water poses severe health risks, including kidney damage and neurological disorders due to its toxic nature and bioaccumulation in the food chain. 
 
@@ -83,5 +85,11 @@ The results of the field testing are presented in Figure 6. The spatiotemporal m
 <img width="523" alt="Screenshot 2024-11-08 at 6 35 58 PM" src="https://github.com/user-attachments/assets/52fe4fe3-14e6-4215-aaa5-6df29854b969">
 
 
+The successful application of the novel detection system in diverse field settings highlights its potential as a valuable tool for environmental monitoring. Its portability, cost-effectiveness, and ease of use make it particularly suitable for resource-limited settings, enabling widespread and continuous monitoring of mercury contamination. Future developments, such as incorporating additional sensors and improving data analytics, could further enhance its capabilities and impact.
 
+
+<img width="294" alt="Screenshot 2024-11-08 at 6 39 59 PM" src="https://github.com/user-attachments/assets/6d209175-7251-442d-8828-d7ec93931aac">
+
+
+# Conclusion
 
