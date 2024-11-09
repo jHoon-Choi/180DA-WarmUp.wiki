@@ -12,12 +12,19 @@ To address these challenges, a novel, cost-effective smartphone-based mercury de
 
 This method detects mercury in water samples by utilizing gold nanoparticles (Au NPs) that change color in the presence of mercury (II) ions. The system's mobile application calculates and displays the mercury concentration based on the captured images, providing immediate results suitable for on-site detection.
 
+The design of the opto-mechanical attachment used with the smartphone, as shown in Figure 1, includes two LEDs (523 nm green and 625 nm red) powered by button cells, illuminating the sample and control solutions placed in cuvettes. The transmitted light through these cuvettes is captured by the smartphone camera through an external lens, which ensures uniform illumination and accurate imaging. This attachment is lightweight and integrates seamlessly with the smartphone, enabling portable and convenient mercury detection.
+
+
 
 <img width="650" alt="Screenshot 2024-11-08 at 5 59 25 PM" src="https://github.com/user-attachments/assets/8e582961-83ab-47bb-a9a0-c023c06fc229">
 
 
 
-The design of the opto-mechanical attachment used with the smartphone, as shown in Figure 1, includes two LEDs (523 nm green and 625 nm red) powered by button cells, illuminating the sample and control solutions placed in cuvettes. The transmitted light through these cuvettes is captured by the smartphone camera through an external lens, which ensures uniform illumination and accurate imaging. This attachment is lightweight and integrates seamlessly with the smartphone, enabling portable and convenient mercury detection.
-
 The system employs a dual-color dual-cuvette colorimetric detection method, utilizing two light sources: a green LED at 523 nm, which serves as a stable reference, and a red LED at 625 nm, significantly affected by the aggregation of Au NPs. The green LED illuminates the bottom half while the red LED illuminates the top half of each cuvette, preventing crosstalk between the lights. This dual-light-source approach enhances the accuracy and sensitivity of the detection by minimizing errors and effectively distinguishing between the sample and control signals. This setup enables a two-color ratiometric method, where the green and red transmission signals are compared to quantify mercury concentration.
+
+
+<img width="363" alt="Screenshot 2024-11-08 at 6 04 35 PM" src="https://github.com/user-attachments/assets/676b4b27-08a1-4145-ae82-e684fd289430">
+
+
+The schematic, in Figure 2a, shows how mercury (II) ions (Hg2+) cause the aggregation of gold nanoparticles (Au NPs) in the presence of NaCl, leading to a color change used for detection. The captured image on a smartphone under dual-wavelength illumination is shown in Figure 2b, where the control (Ctrl) and sample cuvettes are illuminated by red (625 nm) and green (523 nm) LEDs. The distance between the illumination spots ensures accurate measurement. The image processing steps are detailed in Figure 2c, where the application separates the red and green channels to compute the green-to-red (G/R) ratio, normalizing the sample signal (G/R_S) against the control signal (G/R_C) to quantify mercury concentration. This dual-color approach enhances the accuracy and sensitivity of mercury detection.
 
