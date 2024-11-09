@@ -1,5 +1,7 @@
 # Introduction
 
+<img width="294" alt="Screenshot 2024-11-08 at 6 39 59 PM" src="https://github.com/user-attachments/assets/6d209175-7251-442d-8828-d7ec93931aac">
+
 Mercury contamination in water poses severe health risks, including kidney damage and neurological disorders due to its toxic nature and bioaccumulation in the food chain. 
 
 Traditional detection methods, such as Atomic Absorption Spectroscopy (AAS), Inductively Coupled Plasma Mass Spectrometry (ICP-MS), and Atomic Fluorescence Spectroscopy (AFS), are accurate but have significant limitations. They require complex sample preparation, expensive equipment, and trained personnel, making them inaccessible for rapid, on-site detection, particularly in developing regions. 
@@ -18,7 +20,7 @@ The design of the opto-mechanical attachment used with the smartphone, as shown 
 
 
 
-<img width="650" alt="Screenshot 2024-11-08 at 5 59 25 PM" src="https://github.com/user-attachments/assets/8e582961-83ab-47bb-a9a0-c023c06fc229">
+<img width="363" alt="Screenshot 2024-11-08 at 6 39 03 PM" src="https://github.com/user-attachments/assets/c0ecb178-98fb-4c3e-8d70-c355f5b0c139">
 
 
 
