@@ -20,11 +20,17 @@ The design of the opto-mechanical attachment used with the smartphone, as shown 
 
 
 
-The system employs a dual-color dual-cuvette colorimetric detection method, utilizing two light sources: a green LED at 523 nm, which serves as a stable reference, and a red LED at 625 nm, significantly affected by the aggregation of Au NPs. The green LED illuminates the bottom half while the red LED illuminates the top half of each cuvette, preventing crosstalk between the lights. This dual-light-source approach enhances the accuracy and sensitivity of the detection by minimizing errors and effectively distinguishing between the sample and control signals. This setup enables a two-color ratiometric method, where the green and red transmission signals are compared to quantify mercury concentration.
+The system employs a dual-color dual-cuvette colorimetric detection method, utilizing two light sources: a green LED at 523 nm, which serves as a stable reference, and a red LED at 625 nm, significantly affected by the aggregation of Au NPs. The green LED illuminates the bottom half while the red LED illuminates the top half of each cuvette, preventing crosstalk between the lights. 
+
+This dual-light-source approach enhances the accuracy and sensitivity of the detection by minimizing errors and effectively distinguishing between the sample and control signals. This setup enables a two-color ratiometric method, where the green and red transmission signals are compared to quantify mercury concentration.
 
 
 <img width="363" alt="Screenshot 2024-11-08 at 6 04 35 PM" src="https://github.com/user-attachments/assets/676b4b27-08a1-4145-ae82-e684fd289430">
 
 
-The schematic, in Figure 2a, shows how mercury (II) ions (Hg2+) cause the aggregation of gold nanoparticles (Au NPs) in the presence of NaCl, leading to a color change used for detection. The captured image on a smartphone under dual-wavelength illumination is shown in Figure 2b, where the control (Ctrl) and sample cuvettes are illuminated by red (625 nm) and green (523 nm) LEDs. The distance between the illumination spots ensures accurate measurement. The image processing steps are detailed in Figure 2c, where the application separates the red and green channels to compute the green-to-red (G/R) ratio, normalizing the sample signal (G/R_S) against the control signal (G/R_C) to quantify mercury concentration. This dual-color approach enhances the accuracy and sensitivity of mercury detection.
+The schematic, in Figure 2a, shows how mercury (II) ions (Hg2+) cause the aggregation of gold nanoparticles (Au NPs) in the presence of NaCl, leading to a color change used for detection. 
+
+Initially, aptamers bind to mercury(II) ions (Hg²⁺) present in the water sample, leaving the Au NPs exposed. In the presence of sodium chloride (NaCl), the exposed Au NPs aggregate due to the ionic interactions. This aggregation process induces a visible color change from red to blue or purple. The color changes are used to quantify the mercury concentration in parts per billion (ppb). 
+
+The captured image on a smartphone under dual-wavelength illumination is shown in Figure 2b, where the control (Ctrl) and sample cuvettes are illuminated by red (625 nm) and green (523 nm) LEDs. The distance between the illumination spots ensures accurate measurement. The image processing steps are detailed in Figure 2c, where the application separates the red and green channels to compute the green-to-red (G/R) ratio, normalizing the sample signal (G/R_S) against the control signal (G/R_C) to quantify mercury concentration. This dual-color approach enhances the accuracy and sensitivity of mercury detection.
 
