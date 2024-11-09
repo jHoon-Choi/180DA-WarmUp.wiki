@@ -1,14 +1,14 @@
 # Introduction
 
-
-<img width="810" alt="Screenshot 2024-11-08 at 6 43 28 PM" src="https://github.com/user-attachments/assets/1b067fc1-bc19-4143-8a5e-29b426db1c58">
-
-
 Mercury contamination in water poses severe health risks, including kidney damage and neurological disorders due to its toxic nature and bioaccumulation in the food chain. 
 
 Traditional detection methods, such as Atomic Absorption Spectroscopy (AAS), Inductively Coupled Plasma Mass Spectrometry (ICP-MS), and Atomic Fluorescence Spectroscopy (AFS), are accurate but have significant limitations. They require complex sample preparation, expensive equipment, and trained personnel, making them inaccessible for rapid, on-site detection, particularly in developing regions. 
 
 Furthermore, mercury's impact on the environment is profound, affecting aquatic ecosystems globally. The contamination is especially problematic in regions with high industrial activity and artisanal small- scale gold mining, where mercury is often released into water bodies. Therefore, there is a critical need for a detection system that is both effective and accessible.
+
+
+
+<img width="360" alt="Screenshot 2024-11-08 at 6 46 48 PM" src="https://github.com/user-attachments/assets/d4f5e170-0efd-4ca2-857f-fefbaa774c35">
 
 
 
