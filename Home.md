@@ -25,12 +25,32 @@ The system employs a dual-color dual-cuvette colorimetric detection method, util
 This dual-light-source approach enhances the accuracy and sensitivity of the detection by minimizing errors and effectively distinguishing between the sample and control signals. This setup enables a two-color ratiometric method, where the green and red transmission signals are compared to quantify mercury concentration.
 
 
-<img width="363" alt="Screenshot 2024-11-08 at 6 04 35 PM" src="https://github.com/user-attachments/assets/676b4b27-08a1-4145-ae82-e684fd289430">
+
+## Mechanism of Mercury Detection
 
 
 The schematic, in Figure 2a, shows how mercury (II) ions (Hg2+) cause the aggregation of gold nanoparticles (Au NPs) in the presence of NaCl, leading to a color change used for detection. 
 
 Initially, aptamers bind to mercury(II) ions (Hg²⁺) present in the water sample, leaving the Au NPs exposed. In the presence of sodium chloride (NaCl), the exposed Au NPs aggregate due to the ionic interactions. This aggregation process induces a visible color change from red to blue or purple. The color changes are used to quantify the mercury concentration in parts per billion (ppb). 
 
-The captured image on a smartphone under dual-wavelength illumination is shown in Figure 2b, where the control (Ctrl) and sample cuvettes are illuminated by red (625 nm) and green (523 nm) LEDs. The distance between the illumination spots ensures accurate measurement. The image processing steps are detailed in Figure 2c, where the application separates the red and green channels to compute the green-to-red (G/R) ratio, normalizing the sample signal (G/R_S) against the control signal (G/R_C) to quantify mercury concentration. This dual-color approach enhances the accuracy and sensitivity of mercury detection.
 
+
+<img width="363" alt="Screenshot 2024-11-08 at 6 04 35 PM" src="https://github.com/user-attachments/assets/676b4b27-08a1-4145-ae82-e684fd289430">
+
+
+
+The captured image on a smartphone under dual-wavelength illumination is shown in Figure 2b, where the control (Ctrl) and sample cuvettes are illuminated by red (625 nm) and green (523 nm) LEDs. The distance between the illumination spots ensures accurate measurement. 
+
+The image processing steps are detailed in Figure 2c, where the application separates the red and green channels to compute the green-to-red (G/R) ratio, normalizing the sample signal (G/R_S) against the control signal (G/R_C) to quantify mercury concentration. This dual-color approach enhances the accuracy and sensitivity of mercury detection.
+
+
+# Application Interface and Functionality
+
+The smartphone application offers a user-friendly interface for conducting mercury detection tests and viewing results. Users can start a new test, calibrate the device, view contamination maps, and access instructions from the main menu. 
+
+The application guides users through capturing a transmission image of the sample and control cuvettes using the attached optical reader. It processes the image to compute green-to-red signal ratios, converting these ratios into mercury concentration levels using a pre-stored calibration curve. 
+
+Results are displayed on the screen and stored with time stamps and GPS coordinates for detailed tracking. Users can upload results to a secure server for spatiotemporal mapping, showing variations in mercury levels across different locations and times. The application's main menu, calibration, image processing, result display, and mapping features are illustrated in Figure 3.
+
+
+<img width="336" alt="Screenshot 2024-11-08 at 6 23 49 PM" src="https://github.com/user-attachments/assets/95bd35cb-2d75-40fd-bdb4-1fcfbf901121">
