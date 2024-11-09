@@ -22,7 +22,7 @@ The design of the opto-mechanical attachment used with the smartphone, as shown 
 
 
 
-<img width="363" alt="Screenshot 2024-11-08 at 6 39 03 PM" src="https://github.com/user-attachments/assets/c0ecb178-98fb-4c3e-8d70-c355f5b0c139">
+<img width="360" alt="Screenshot 2024-11-08 at 6 39 03 PM" src="https://github.com/user-attachments/assets/c0ecb178-98fb-4c3e-8d70-c355f5b0c139">
 
 
 
@@ -40,7 +40,7 @@ Initially, aptamers bind to mercury(II) ions (Hg²⁺) present in the water samp
 
 
 
-<img width="517" alt="Screenshot 2024-11-08 at 6 37 01 PM" src="https://github.com/user-attachments/assets/25b0b0c5-09b7-4654-9b4b-9d9a40d69926">
+<img width="500" alt="Screenshot 2024-11-08 at 6 37 01 PM" src="https://github.com/user-attachments/assets/25b0b0c5-09b7-4654-9b4b-9d9a40d69926">
 
 
 
@@ -60,7 +60,7 @@ Results are displayed on the screen and stored with time stamps and GPS coordina
 
 
 
-<img width="507" alt="Screenshot 2024-11-08 at 6 36 26 PM" src="https://github.com/user-attachments/assets/0aa6cd85-a135-48f9-a3d2-abdab5ed0db6">
+<img width="500" alt="Screenshot 2024-11-08 at 6 36 26 PM" src="https://github.com/user-attachments/assets/0aa6cd85-a135-48f9-a3d2-abdab5ed0db6">
 
 
 
@@ -82,14 +82,15 @@ Data from each test, including the mercury concentration levels, GPS coordinates
 The results of the field testing are presented in Figure 6. The spatiotemporal map shows the distribution of mercury concentrations across different locations. Higher mercury levels were observed in coastal areas, particularly in the San Francisco Bay, likely due to industrial discharge and other anthropogenic activities. In contrast, city tap water samples generally showed undetectable levels of mercury, indicating effective municipal water treatment processes.
 
 
-<img width="523" alt="Screenshot 2024-11-08 at 6 35 58 PM" src="https://github.com/user-attachments/assets/52fe4fe3-14e6-4215-aaa5-6df29854b969">
+<img width="360" alt="Screenshot 2024-11-08 at 6 35 58 PM" src="https://github.com/user-attachments/assets/52fe4fe3-14e6-4215-aaa5-6df29854b969">
 
 
 The successful application of the novel detection system in diverse field settings highlights its potential as a valuable tool for environmental monitoring. Its portability, cost-effectiveness, and ease of use make it particularly suitable for resource-limited settings, enabling widespread and continuous monitoring of mercury contamination. Future developments, such as incorporating additional sensors and improving data analytics, could further enhance its capabilities and impact.
 
 
-<img width="294" alt="Screenshot 2024-11-08 at 6 39 59 PM" src="https://github.com/user-attachments/assets/6d209175-7251-442d-8828-d7ec93931aac">
+<img width="500" alt="Screenshot 2024-11-08 at 6 39 59 PM" src="https://github.com/user-attachments/assets/6d209175-7251-442d-8828-d7ec93931aac">
 
 
 # Conclusion
 
+In summary, this study introduced a cost-effective, smartphone-based mercury detection system using a plasmonic colorimetric assay. This innovative system integrates a lightweight opto-mechanical attachment and a custom- developed Android application to enable rapid digital quantification of mercury concentration in water samples. The main advantages of the system include its portability, ease of use, and rapid on-site detection, making it particularly suitable for resource-limited settings. However, it requires initial calibration and is influenced by ambient light conditions. Future research should focus on enhancing robustness against varying environmental conditions, expanding detection capabilities to other contaminants, and improving data analytics for comprehensive environmental monitoring. Collaboration with public health organizations could help implement this technology more broadly, facilitating widespread and continuous monitoring of mercury contamination.
