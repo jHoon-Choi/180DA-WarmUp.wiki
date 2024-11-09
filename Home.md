@@ -73,7 +73,7 @@ Specificity tests evaluated the system's ability to detect mercury (II) ions ami
 
 
 
-# Mapping of Mercury Concentration in Water Samples in California
+## Mapping of Mercury Concentration in Water Samples in California
 
 To validate the effectiveness of our smartphone-based mercury detection system, they conducted field tests at over 50 different locations in California, including city tap water sources, rivers, lakes, and coastal areas. Water samples were collected in sterile containers and tested on-site using the system. The same protocol for sample preparation and detection, as detailed earlier, was followed to ensure consistency and accuracy across all tests.
 
@@ -96,6 +96,6 @@ The successful application of the novel detection system in diverse field settin
 In summary, this study introduced a cost-effective, smartphone-based mercury detection system using a plasmonic colorimetric assay. This innovative system integrates a lightweight opto-mechanical attachment and a custom- developed Android application to enable rapid digital quantification of mercury concentration in water samples. The main advantages of the system include its portability, ease of use, and rapid on-site detection, making it particularly suitable for resource-limited settings. However, it requires initial calibration and is influenced by ambient light conditions. Future research should focus on enhancing robustness against varying environmental conditions, expanding detection capabilities to other contaminants, and improving data analytics for comprehensive environmental monitoring. Collaboration with public health organizations could help implement this technology more broadly, facilitating widespread and continuous monitoring of mercury contamination.
 
 
-## References
+### References
 
 - https://pubs.acs.org/doi/10.1021/nn406571t
